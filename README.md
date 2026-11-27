@@ -79,7 +79,7 @@ My goal is to continue making the original Sakura Wars Dreamcast games accessibl
 
 Once Dreamcast Beta testing and corrections are finished, I plan to port the validated English translation to the PlayStation 2 remake, then translate the new dialogue and scenes exclusive to that version. For now, **only the PS2 menus and interface are being translated**.
 
-- [PS2 remake — project details and roadmap](https://github.com/wakabayashy/wakabayashy/blob/main/projects/sakura-wars-in-hot-blood-ps2.md)
+- [PS2 remake — project details and roadmap](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
 
 ## Links
 
