@@ -2,7 +2,7 @@
 
 **An independent English translation project for Sakura Wars (Sakura Taisen) on Sega Dreamcast.**
 
-**Translation: 100% complete — Beta Coming Soon!**
+**Translation: 100% complete — Private Beta testing in progress.**
 
 ## About the Project
 
@@ -12,7 +12,7 @@ Some of you may already know me from my Sakura Wars 4 English translation projec
 
 I'm happy to announce that **all of the Japanese text in Sakura Wars 1 has now been translated into English!**
 
-The project is currently approaching its Beta testing phase.
+The project is currently undergoing private Beta testing by invited players.
 
 ## Translation Information
 
@@ -32,8 +32,8 @@ Although the translation is complete, some dialogue may still require contextual
 - **Game:** Sakura Wars / Sakura Taisen (2000)
 - **English translation:** 100% complete
 - **Translation method:** Independent AI-assisted translation
-- **Current status:** Beta preparation
-- **Beta testing:** Coming soon
+- **Current status:** Private Beta testing in progress
+- **Beta testing:** In progress (private; access available on request through Discord)
 - **Public release:** To be announced
 
 ## What Is Translated?
@@ -49,13 +49,13 @@ The English translation covers the game's text, including:
 - System messages
 - Other in-game text
 
-All text has been translated, but full gameplay testing is still required.
+All text has been translated, and current playthrough testing is checking remaining contextual, layout, event and technical issues.
 
 ## Beta Testing
 
-**Beta testing will begin soon!**
+**Private Beta testing is currently in progress.**
 
-The upcoming testing phase will focus on:
+The current testing phase focuses on:
 
 - Text display and formatting
 - Dialogue and contextual errors
@@ -67,13 +67,19 @@ The upcoming testing phase will focus on:
 
 Full playthrough testing will be especially valuable.
 
-More information about Beta access will be announced when the testing build is ready.
+Interested testers can request private Beta access through Discord; access is authorized individually.
 
 ## My Previous Work
 
 I'm also the creator of the **Sakura Wars 4 English translation project for Sega Dreamcast**.
 
 My goal is to continue making the original Sakura Wars Dreamcast games accessible to English-speaking players.
+
+## Related Project: Sakura Wars: In Hot Blood (PS2)
+
+Once Dreamcast Beta testing and corrections are finished, I plan to port the validated English translation to the PlayStation 2 remake, then translate the new dialogue and scenes exclusive to that version. For now, **only the PS2 menus and interface are being translated**.
+
+- [PS2 remake — project details and roadmap](https://github.com/wakabayashy/wakabayashy/blob/main/projects/sakura-wars-in-hot-blood-ps2.md)
 
 ## Links
 
@@ -89,4 +95,4 @@ The project is intended to distribute an English translation patch, not the orig
 
 You will need your own copy of the original Japanese Dreamcast game to use the patch.
 
-**Sakura Wars 1 Dreamcast — 100% translated, Beta coming soon!**
+**Sakura Wars 1 Dreamcast — 100% translated, private Beta testing in progress.**
